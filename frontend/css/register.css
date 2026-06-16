@@ -1,0 +1,11 @@
+button {
+  margin-top: 5px;
+}
+
+.auth-card {
+  border-top: 5px solid #0057d9;
+}
+
+.auth-card h1 {
+  color: #0057d9;
+}

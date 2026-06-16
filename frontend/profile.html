@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Профиль | Kolesa App</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="cars.html" class="logo">Kolesa App</a>
+
+    <nav>
+      <a href="cars.html">Объявления</a>
+      <a href="profile.html">Мой профиль</a>
+      <a href="login.html" id="logoutLink">Выйти</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container profile-page">
+
+  <section class="profile-card">
+    <img id="avatar" class="avatar" src="" alt="Аватар">
+
+    <div>
+      <h1 id="fullName"></h1>
+      <p id="username"></p>
+      <p id="phone"></p>
+      <form id="avatarForm" class="avatar-form" enctype="multipart/form-data">
+        <input type="file" id="avatarInput" accept="image/png, image/jpeg" required>
+        <button type="submit">Обновить фото</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="add-card">
+    <h2>Добавить объявление</h2>
+
+    <form id="addAdForm">
+      <input type="text" id="brand" placeholder="Марка" required>
+      <input type="text" id="model" placeholder="Модель" required>
+      <input type="number" id="year" placeholder="Год выпуска" required>
+      <input type="number" id="price" placeholder="Цена" required>
+      <textarea id="description" placeholder="Описание автомобиля" required></textarea>
+
+      <button type="submit">Опубликовать</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Мои объявления</h2>
+    <div id="myAds" class="my-ads"></div>
+  </section>
+
+</main>
+
+<script src="js/profile.js"></script>
+</body>
+</html>

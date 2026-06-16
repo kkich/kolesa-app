@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Регистрация | Kolesa App</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+  <div class="auth-page">
+    <div class="auth-card">
+      <h1>Kolesa App</h1>
+      <p class="subtitle">Создайте аккаунт для подачи объявлений</p>
+
+      <form id="registerForm">
+        <input type="text" id="full_name" placeholder="ФИО" required>
+        <input type="text" id="username" placeholder="Логин" required>
+        <input type="tel" id="phone_number" placeholder="+7 777 123 45 67" required>
+        <input type="password" id="password" placeholder="Пароль" required>
+
+        <button type="submit">Зарегистрироваться</button>
+      </form>
+
+      <p id="message"></p>
+
+      <div class="auth-links">
+        <a href="login.html">Уже есть аккаунт? Войти</a>
+        <a href="cars.html">Смотреть объявления</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/register.js"></script>
+</body>
+</html>

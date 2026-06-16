@@ -1,0 +1,141 @@
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.container {
+  width: 1200px;
+  max-width: calc(100% - 40px);
+  margin: 0 auto;
+}
+
+.nav {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #0057d9;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+nav a {
+  color: #222;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+main {
+  padding-top: 28px;
+}
+
+.page-title {
+  font-size: 34px;
+  margin-bottom: 24px;
+}
+
+.filters {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.08);
+  margin-bottom: 28px;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.4fr 140px;
+  gap: 18px;
+  align-items: end;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #5f6b7a;
+  font-size: 14px;
+}
+
+.filters input,
+.filters select {
+  width: 100%;
+  height: 52px;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  background: white;
+  font-size: 15px;
+}
+
+.filters button {
+  height: 52px;
+  border-radius: 9px;
+  font-size: 16px;
+}
+
+.cars-count {
+  margin-bottom: 18px;
+  font-size: 17px;
+}
+
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 24px;
+  padding-bottom: 40px;
+}
+
+.car-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.car-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.car-info {
+  padding: 16px;
+}
+
+.car-title {
+  font-size: 21px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.price {
+  color: #0057d9;
+  font-size: 21px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.phone {
+  color: #333;
+}
+
+@media (max-width: 850px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    flex-direction: column;
+    height: auto;
+    padding: 16px 0;
+    gap: 12px;
+  }
+}
